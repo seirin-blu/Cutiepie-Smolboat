@@ -7,3 +7,8 @@ This is a case for both Cutepie and Orthopie keyboard PCBs. [Original PCB](https
 The files marked as "Daughterboard Holes" has holes that you screw the daughterboard into. The files marked as "Daughterboard Posts" has slightly undersized posts that do not require screws but will allow the daughterboard to move up and down about 2mm freely.
 
 This project is under the same license as the original (second link)
+
+EDIT FOR ZIP618 FORK:
+I(zip618) made some slight modifications to the existing files. I added a bottom with a 5 degree angle and tops with WKL, HHKB, and UHHKB blockers.
+
+Carries the same license as the upstreams.
